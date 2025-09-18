@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulador de Fenômenos Naturais</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f0f4f8;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    .menu button {
+      margin: 10px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .menu button:hover {
+      background-color: #005fa3;
+    }
+
+    #simulacao {
+      margin-top: 30px;
+      padding: 20px;
+      border: 2px dashed #ccc;
+      min-height: 200px;
+      background-color: #fff;
+    }
+
+    @keyframes shake {
+      0% { transform: translate(1px, 1px); }
+      25% { transform: translate(-1px, -2px); }
+      50% { transform: translate(2px, 0px); }
+      75% { transform: translate(-1px, 2px); }
+      100% { transform: translate(1px, -1px); }
+    }
+  </style>
+</head>
+<body>
+  <h1>🌍 Simulador de Fenômenos Naturais</h1>
+  <div class="menu">
+    <button onclick="simularEclipse()">Eclipse Solar</button>
+    <button onclick="simularTerremoto()">Terremoto</button>
+    <button onclick="simularEvolucao()">Evolução Genética</button>
+  </div>
+  <div id="simulacao"></div>
+
+  <script>
+    function simularEclipse() {
+      document.getElementById("simulacao").innerHTML = `
+        <h2>🌞 Eclipse Solar</h2>
+        <p>Durante um eclipse solar, a Lua passa entre a Terra e o Sol, bloqueando a luz solar.</p>
+        <div style="position: relative; height: 150px;">
+          <div style="width: 100px; height: 100px; background: yellow; border-radius: 50%; position: absolute; left: 50px;"></div>
+          <div style="width: 100px; height: 100px; background: gray; border-radius: 50%; position: absolute; left: 80px;"></div>
+        </div>
+      `;
+    }
+
+    function simularTerremoto() {
+      document.getElementById("simulacao").innerHTML = `
+        <h2>🌋 Terremoto</h2>
+        <p>Um terremoto ocorre quando há liberação de energia acumulada nas placas tectônicas.</p>
+        <div style="animation: shake 0.5s infinite;">🌍 Tremor em andamento...</div>
+      `;
+    }
+
+    function simularEvolucao() {
+      document.getElementById("simulacao").innerHTML = `
+        <h2>🧬 Evolução Genética</h2>
+        <p>Mutação e seleção natural alteram a frequência de genes em uma população ao longo do tempo.</p>
+        <ul>
+          <li>Geração 1: 🐞🐞🐞</li>
+          <li>Geração 2: 🐞🐞🦋</li>
+          <li>Geração 3: 🦋🦋🦋</li>
+        </ul>
+      `;
+    }
+  </script>
+</body>
+</html>
